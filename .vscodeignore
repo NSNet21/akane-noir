@@ -1,6 +1,7 @@
 .vscode/**
 .git/**
 .github/**
+.gitignore
 node_modules/**
 *.vsix
 User attachment.png
