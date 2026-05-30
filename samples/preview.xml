@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme name="Akane Noir" publisher="nsnet">
+  <tagline>茜ノワール</tagline>
+  <palette>
+    <color role="editorBackground">#30364d</color>
+    <color role="foreground">#ead9df</color>
+    <color role="accent">#ff304d</color>
+  </palette>
+</theme>

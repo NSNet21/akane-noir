@@ -1,0 +1,17 @@
+theme:
+  name: Akane Noir
+  tagline: "茜ノワール"
+  publisher: nsnet
+  version: 0.1.0
+  semanticHighlighting: true
+
+palette:
+  editorBackground: "#30364d"
+  foreground: "#ead9df"
+  accent: "#ff304d"
+
+checks:
+  - syntax contrast
+  - focused icons
+  - inactive sidebar text
+  - selection highlight

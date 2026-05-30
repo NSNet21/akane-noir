@@ -1,0 +1,10 @@
+.vscode/**
+.git/**
+.github/**
+node_modules/**
+*.vsix
+User attachment.png
+samples/**
+context.md
+theme-metadata.md
+theme-config.seed.json

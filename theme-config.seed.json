@@ -1,0 +1,193 @@
+{
+  "project": {
+    "folder": "red-theme",
+    "purpose": "Draft metadata and theme configuration seed for the Akane Noir VS Code color theme extension.",
+    "source": "Local workspace inspection plus user-provided screenshots.",
+    "status": "seed-data-only"
+  },
+  "marketplace": {
+    "publisher": "nsnet",
+    "extensionName": "akane-noir",
+    "extensionId": "nsnet.akane-noir",
+    "displayName": "Akane Noir",
+    "categories": ["Themes"],
+    "visibility": "public",
+    "initialVersion": "0.1.0"
+  },
+  "identity": {
+    "author": "Akame",
+    "themeLabel": "Akane Noir",
+    "tagline": "茜ノワール",
+    "description": "A dark akane/crimson-accented VS Code theme by Akame.",
+    "license": "MIT",
+    "repository": null
+  },
+  "vscodeManifestDraft": {
+    "name": "akane-noir",
+    "displayName": "Akane Noir",
+    "description": "A dark akane/crimson-accented VS Code theme by Akame.",
+    "version": "0.1.0",
+    "publisher": "nsnet",
+    "author": {
+      "name": "Akame"
+    },
+    "license": "MIT",
+    "engines": {
+      "vscode": "^1.85.0"
+    },
+    "categories": ["Themes"],
+    "keywords": ["theme", "dark theme", "red theme", "akane", "noir", "vscode theme", "akame"],
+    "extensionKind": ["ui"],
+    "contributes": {
+      "themes": [
+        {
+          "label": "Akane Noir",
+          "uiTheme": "vs-dark",
+          "path": "./themes/akane-noir-color-theme.json"
+        }
+      ]
+    }
+  },
+  "themeDraft": {
+    "name": "Akane Noir",
+    "type": "dark",
+    "uiTheme": "vs-dark",
+    "semanticHighlighting": true,
+    "themeFile": "themes/akane-noir-color-theme.json",
+    "palette": {
+      "baseBackground": "#0b0b0f",
+      "editorBackground": "#30364d",
+      "sidebarBackground": "#252b3f",
+      "activityBarBackground": "#23283a",
+      "activeTabBackground": "#3a4058",
+      "foreground": "#d9e1ff",
+      "mutedForeground": "#8f9bb8",
+      "redAccent": "#ff304d",
+      "blueAccent": "#1fa2ff",
+      "cyanAccent": "#00d5ff",
+      "greenAccent": "#8cff6a",
+      "yellowAccent": "#ffd166",
+      "purpleAccent": "#d76dff",
+      "orangeAccent": "#ff9f1c"
+    },
+    "colors": {
+      "editor.background": "#30364d",
+      "editor.foreground": "#d9e1ff",
+      "editorLineNumber.foreground": "#8f9bb8",
+      "editorCursor.foreground": "#ff304d",
+      "editor.selectionBackground": "#4b5578",
+      "editor.inactiveSelectionBackground": "#3f4663",
+      "editor.lineHighlightBackground": "#363d56",
+      "activityBar.background": "#23283a",
+      "activityBar.foreground": "#ffffff",
+      "activityBar.inactiveForeground": "#8f9bb8",
+      "activityBar.activeBorder": "#ff304d",
+      "sideBar.background": "#252b3f",
+      "sideBar.foreground": "#d9e1ff",
+      "tab.activeBackground": "#3a4058",
+      "tab.inactiveBackground": "#252b3f",
+      "tab.activeForeground": "#ffffff",
+      "statusBar.background": "#23283a",
+      "statusBar.foreground": "#d9e1ff",
+      "titleBar.activeBackground": "#0b0b0f",
+      "titleBar.activeForeground": "#ffffff",
+      "badge.background": "#ff304d",
+      "badge.foreground": "#ffffff",
+      "errorForeground": "#ff304d",
+      "focusBorder": "#ff304d"
+    },
+    "tokenColors": [
+      {
+        "name": "Comments",
+        "scope": ["comment", "punctuation.definition.comment"],
+        "settings": {
+          "foreground": "#8f9bb8",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "name": "Keywords",
+        "scope": ["keyword", "storage", "storage.type"],
+        "settings": {
+          "foreground": "#d76dff"
+        }
+      },
+      {
+        "name": "Strings",
+        "scope": ["string", "constant.other.symbol"],
+        "settings": {
+          "foreground": "#8cff6a"
+        }
+      },
+      {
+        "name": "Numbers And Constants",
+        "scope": ["constant.numeric", "constant.language", "constant.character"],
+        "settings": {
+          "foreground": "#ff9f1c"
+        }
+      },
+      {
+        "name": "Functions",
+        "scope": ["entity.name.function", "support.function", "meta.function-call"],
+        "settings": {
+          "foreground": "#1fa2ff"
+        }
+      },
+      {
+        "name": "Variables",
+        "scope": ["variable", "meta.definition.variable.name"],
+        "settings": {
+          "foreground": "#00d5ff"
+        }
+      },
+      {
+        "name": "Types And Classes",
+        "scope": ["entity.name.type", "entity.name.class", "support.type"],
+        "settings": {
+          "foreground": "#ffd166"
+        }
+      },
+      {
+        "name": "Invalid",
+        "scope": ["invalid", "invalid.illegal"],
+        "settings": {
+          "foreground": "#ffffff",
+          "background": "#ff304d"
+        }
+      }
+    ],
+    "semanticTokenColors": {
+      "variable": "#00d5ff",
+      "parameter": "#d9e1ff",
+      "property": "#d9e1ff",
+      "function": "#1fa2ff",
+      "method": "#1fa2ff",
+      "class": "#ffd166",
+      "interface": "#ffd166",
+      "enum": "#ffd166",
+      "keyword": "#d76dff",
+      "string": "#8cff6a",
+      "number": "#ff9f1c",
+      "comment": {
+        "foreground": "#8f9bb8",
+        "italic": true
+      }
+    }
+  },
+  "plannedFiles": {
+    "packageJson": "package.json",
+    "themeJson": "themes/akane-noir-color-theme.json",
+    "readme": "README.md",
+    "changelog": "CHANGELOG.md",
+    "license": "LICENSE",
+    "icon": "assets/icon.png",
+    "preview": "assets/preview.png",
+    "vscodeIgnore": ".vscodeignore"
+  },
+  "openDecisions": [
+    "Confirm final license.",
+    "Add GitHub repository URL after repo creation.",
+    "Choose final Marketplace gallery banner color.",
+    "Replace screenshot-derived palette values with final custom theme colors."
+  ]
+}

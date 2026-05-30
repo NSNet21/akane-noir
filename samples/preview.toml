@@ -1,0 +1,15 @@
+[theme]
+name = "Akane Noir"
+tagline = "茜ノワール"
+publisher = "nsnet"
+version = "0.1.0"
+semantic_highlighting = true
+
+[palette]
+editor_background = "#30364d"
+foreground = "#ead9df"
+accent = "#ff304d"
+
+[[checks]]
+name = "focused icons"
+status = "needs visual review"

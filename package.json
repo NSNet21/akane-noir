@@ -1,0 +1,46 @@
+{
+  "name": "akane-noir",
+  "displayName": "Akane Noir",
+  "description": "A calm gray-dark VS Code theme with warm akane accents by Akame.",
+  "version": "0.1.0",
+  "publisher": "nsnet",
+  "author": {
+    "name": "Akame"
+  },
+  "icon": "assets/icon.png",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "gray dark",
+    "red theme",
+    "akane",
+    "noir",
+    "akame"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "scripts": {
+    "test": "node scripts/validate-theme.mjs"
+  },
+  "galleryBanner": {
+    "color": "#16171f",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Akane Noir",
+        "uiTheme": "vs-dark",
+        "path": "./themes/akane-noir-color-theme.json"
+      }
+    ]
+  }
+}

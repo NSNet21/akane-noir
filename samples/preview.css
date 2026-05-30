@@ -1,0 +1,23 @@
+:root {
+  --surface: #30364d;
+  --foreground: #ead9df;
+  --accent: #ff304d;
+  --muted: #9b8790;
+}
+
+body {
+  margin: 0;
+  color: var(--foreground);
+  background: var(--surface);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.theme-card {
+  border: 1px solid color-mix(in srgb, var(--accent), transparent 45%);
+  padding: 24px;
+}
+
+.theme-card button:hover {
+  color: white;
+  background: var(--accent);
+}
