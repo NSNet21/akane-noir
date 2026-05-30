@@ -10,6 +10,12 @@ GitHub description:
 A calm gray-dark VS Code theme with warm akane accents by Akame.
 ```
 
+Repository:
+
+```text
+https://github.com/NSNet21/akane-noir
+```
+
 ## Preview
 
 ![Akane Noir editor preview](./screen-shot/akane-noir-editor-preview.jpg)

@@ -9,6 +9,10 @@
   },
   "icon": "assets/icon.png",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NSNet21/akane-noir.git"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },

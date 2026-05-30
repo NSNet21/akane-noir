@@ -20,7 +20,7 @@ Root `CONTEXT.md` owns workspace-level agreements. This file owns Akane Noir-spe
 | Package name | `akane-noir` |
 | Marketplace publisher | `nsnet` |
 | Extension id | `nsnet.akane-noir` |
-| Planned GitHub repo | `akane-noir` |
+| Planned GitHub repo | `https://github.com/NSNet21/akane-noir` |
 | GitHub repo description | `A calm gray-dark VS Code theme with warm akane accents by Akame.` |
 | Display name | `Akane Noir` |
 | Theme label | `Akane Noir` |
